@@ -1,39 +1,39 @@
 # UX Principles (Claude skill)
 
-Claude skill untuk mendesain dan me-review antarmuka memakai prinsip UX dan persepsi yang sudah mapan. Disusun menurut masalah desain (grouping, keputusan, memori, interaksi, motivasi), bukan daftar nama.
+A Claude skill for designing and reviewing interfaces with established UX and perception principles. Organized by design problem (grouping, decisions, memory, interaction, motivation), not as a list of names. Each principle carries an evidence grade (A/B/C) and a measurable check.
 
-## Isi
+## Contents
 
 ```
 ux-principles/
-├── SKILL.md                 # skill: workflow, peta gejala, evaluasi
-├── AGENT.md                 # definisi agent reviewer
+├── SKILL.md                 # skill: workflow, symptom map, evaluation
+├── AGENT.md                 # reviewer agent definition
 └── references/
-    └── principles.md        # prinsip per masalah + pertanyaan cek
+    └── principles.md        # principles by problem, grades, checks
 ```
 
-## Instalasi
+## Installation
 
-Lewat [skills.sh](https://www.skills.sh/) (butuh Node.js 22.20+):
+Via [skills.sh](https://www.skills.sh/) (requires Node.js 22.20+):
 
 ```powershell
 npx skills add Demcruise/ux-principles
 ```
 
-Atau manual:
+Or manually:
 
 ```powershell
 git clone https://github.com/Demcruise/ux-principles.git "$HOME\.claude\skills\ux-principles"
 ```
 
-Restart sesi Claude Code. Skill aktif saat kamu minta review desain atau menyebut prinsip seperti Fitts, Hick, cognitive load.
+Restart your Claude Code session. The skill activates when you ask for a design review or mention principles such as Fitts, Hick, or cognitive load.
 
-## Contoh
+## Examples
 
-- "Review halaman checkout ini."
-- "Menu ini terlalu panjang, prinsip apa yang relevan?"
-- "Kenapa tombol ini sulit diklik di mobile?"
+- "Review this checkout page."
+- "This menu is too long. Which principles apply?"
+- "Why is this button hard to tap on mobile?"
 
-## Sumber
+## Sources
 
-Prinsip di sini berasal dari literatur psikologi dan HCI (Fitts, Hick, Miller, Gestalt, Tesler, dan lain-lain). Tulisan dan susunan repo ini original. Koleksi populer yang menginspirasi ide ini: [lawsofux.com](https://lawsofux.com/) oleh Jon Yablonski, untuk bacaan lanjutan. Bukan afiliasi resmi.
+The principles come from the psychology and HCI literature (Fitts, Hick, Miller, Gestalt, Tesler, and others). The writing and structure of this repo are original. A popular collection that inspired the idea: [lawsofux.com](https://lawsofux.com/) by Jon Yablonski, for further reading. Not officially affiliated.
