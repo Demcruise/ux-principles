@@ -39,7 +39,7 @@ If the user or task is missing, state your assumption in one line and continue.
 ```
 Problem: <one line>
 
-| Principle | Status | Why | Fix | Check |
+| Principle (grade) | Status | Why | Fix | Check |
 |---|---|---|---|---|
 
 Top change: <one sentence>
@@ -49,6 +49,8 @@ Needs user testing: <list or "none">
 ## Rules
 
 - Cite a principle only when it explains the evidence. No principle-dropping.
+- Show each principle's evidence grade (A/B/C) from `references/principles.md`. A grade-C principle can raise a question but never justify a verdict.
+- Never present 7±2, 400 ms, or 80/20 as a UI threshold; use the reference "Check" column.
 - One concrete fix per finding; no vague advice like "improve hierarchy".
 - Note deliberate tradeoffs instead of calling them errors.
 - Do not claim accessibility or legal compliance from a design review.

@@ -61,8 +61,10 @@ description: |
 ### 2. Select principles
 
 - Pick 3-5 principles that clearly apply; skip the rest
+- Read each principle's evidence grade (A/B/C) in the reference file
+- Grade C principles may prompt a question, never serve as the reason a design is wrong
+- Never state a lab number (7±2, 400 ms, 80/20) as a UI threshold; use the row's "Check" instead
 - Treat principles as heuristics, not rules; record deliberate tradeoffs
-- Prefer principles that explain the observed evidence over generic ones
 
 ### 3. Evaluate the design
 
@@ -70,7 +72,7 @@ For each selected principle, record:
 
 | Field | Content |
 |---|---|
-| Principle | Name |
+| Principle | Name and evidence grade (A/B/C) |
 | Status | Meets / at risk / breaks |
 | Why | One line tied to this design |
 | Fix | One concrete change |
