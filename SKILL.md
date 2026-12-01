@@ -1,34 +1,38 @@
 ---
-name: lawofux
-description: Apply the Laws of UX (https://lawsofux.com/) when designing, reviewing, or critiquing interfaces. Use for UI/UX design decisions, design reviews, usability feedback, layout and navigation choices, forms, onboarding, and when the user mentions Fitts's Law, Hick's Law, Jakob's Law, Miller's Law, Gestalt grouping, cognitive load, or "laws of UX".
+name: ux-principles
+description: Review or design interfaces using proven UX and perception principles, organized by the design problem at hand. Use for UI/UX critique, usability review, layout and grouping, navigation and menus, forms, onboarding, loading and feedback, progress and engagement, and when the user mentions Fitts, Hick, Jakob, Miller, Gestalt, cognitive load, or asks "why is this hard to use".
 ---
 
-# Law of UX
+# UX Principles
 
-Use the 30 laws in [references/laws.md](references/laws.md) to ground UI decisions in established psychology and design principles.
+Diagnose an interface by problem type, then apply the matching principles from [references/principles.md](references/principles.md).
 
 ## Workflow
 
-1. Identify what is being designed or reviewed (screen, flow, component, copy).
-2. Pick the 3-5 most relevant laws. Do not list all 30.
-   - Layout, grouping, visual hierarchy: Proximity, Similarity, Common Region, Uniform Connectedness, Prägnanz, Von Restorff.
-   - Menus, forms, long lists: Hick's Law, Choice Overload, Miller's Law, Chunking, Serial Position.
-   - Click/tap targets: Fitts's Law.
-   - Speed and feedback: Doherty Threshold.
-   - Onboarding and conventions: Jakob's Law, Mental Model, Paradox of the Active User.
-   - Engagement and progress: Goal-Gradient, Zeigarnik, Peak-End, Flow.
-   - Complexity tradeoffs: Tesler's Law, Occam's Razor, Cognitive Load.
-   - Prioritization: Pareto Principle.
-3. For each chosen law: state the law, say how the design meets or breaks it, and give one concrete fix.
-4. Stay honest: if a law doesn't clearly apply, skip it. Laws are heuristics, not rules; note when a tradeoff is deliberate.
-5. For the original write-up of a law, point to `https://lawsofux.com/<slug>/` (slugs in the reference file). Do not copy site text; summarize in your own words.
+1. Name the problem in one line (e.g. "users miss the main button", "checkout feels long").
+2. Open the matching section in the reference file. Take at most 3-5 principles.
+3. For each: say whether the design meets, risks, or breaks it, why, and one concrete fix.
+4. Skip principles that do not clearly apply. They are heuristics, not rules; note deliberate tradeoffs.
+5. If you can, back the fix with a check the user can run (5-second test, click-target measurement, response timing).
+
+## Problem map
+
+| Symptom | Section in reference |
+|---------|----------------------|
+| Cluttered, hard to scan, unclear grouping | Grouping and hierarchy |
+| Users overwhelmed, slow to decide | Choices and decisions |
+| Users forget, get lost, drop off mid-task | Memory and attention |
+| Missed or hard-to-hit controls, slow feel | Interaction and speed |
+| Product feels unfamiliar or confusing | Expectations and learning |
+| Low completion, weak motivation | Motivation and progress |
+| Too many features, unclear priorities | Simplicity and priorities |
 
 ## Output format
 
 ```
-**<Law name>**: <met / broken / at risk>
-Why: <one line tied to the design>
+**<Principle>**: <meets / at risk / breaks>
+Why: <one line tied to this design>
 Fix: <one concrete change>
 ```
 
-Order findings by impact. End with the single change that would help most.
+Order by impact. End with the single change that helps most.
