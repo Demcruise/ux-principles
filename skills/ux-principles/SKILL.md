@@ -37,6 +37,7 @@ description: |
 | Build UI from specs | `ui-software-engineer` |
 | Prototypes, in-product UX audits | `ux-software-engineer` |
 | Requirements | `business-analyst` |
+| One named law in depth (e.g. `fitts-law`, `hicks-law`) | the single-law skill of the same name in this repo |
 
 ## Core Workflows
 
