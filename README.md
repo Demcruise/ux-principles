@@ -1,65 +1,44 @@
-# Law of UX
+# Law of UX (Claude skill)
 
-Catatan dan referensi tentang hukum-hukum UX (psikologi dan prinsip desain) yang dipakai saat merancang antarmuka.
+Claude skill yang menerapkan [Laws of UX](https://lawsofux.com/) saat mendesain atau me-review antarmuka. Berisi 30 hukum UX dengan ringkasan singkat dan cara menerapkannya.
 
-## Tujuan
+Konten ditulis ulang dengan kata sendiri. Baca versi asli lengkap di lawsofux.com (karya Jon Yablonski).
 
-- Merangkum prinsip UX dalam bahasa singkat dan praktis.
-- Jadi acuan cepat saat desain, review, dan diskusi tim.
-- Tiap hukum punya definisi, contoh penerapan, dan sumber.
-
-## Daftar Hukum
-
-| Hukum | Inti |
-|-------|------|
-| Fitts's Law | Waktu menjangkau target bergantung pada jarak dan ukuran target. |
-| Hick's Law | Makin banyak pilihan, makin lama keputusan dibuat. |
-| Jakob's Law | Pengguna mengharapkan situs bekerja seperti situs lain yang mereka kenal. |
-| Miller's Law | Memori kerja manusia terbatas, sekitar 7 ± 2 item. |
-| Law of Proximity | Elemen yang berdekatan dianggap berkelompok. |
-| Law of Similarity | Elemen yang mirip dianggap terkait. |
-| Law of Common Region | Elemen dalam batas yang sama dianggap satu kelompok. |
-| Von Restorff Effect | Elemen yang beda dari sekitarnya paling diingat. |
-| Serial Position Effect | Item pertama dan terakhir paling mudah diingat. |
-| Peak-End Rule | Pengalaman dinilai dari momen puncak dan akhirnya. |
-| Doherty Threshold | Respons di bawah 400 ms menjaga pengguna tetap produktif. |
-| Postel's Law | Konservatif saat mengirim, toleran saat menerima. |
-| Tesler's Law | Kompleksitas tidak hilang, hanya dipindahkan. |
-| Zeigarnik Effect | Tugas yang belum selesai lebih diingat. |
-| Goal-Gradient Effect | Motivasi naik saat makin dekat ke tujuan. |
-| Aesthetic-Usability Effect | Tampilan menarik dianggap lebih mudah dipakai. |
-| Occam's Razor | Pilih solusi paling sederhana yang cukup. |
-| Pareto Principle | Sekitar 80% hasil datang dari 20% penyebab. |
-| Parkinson's Law | Pekerjaan mengembang mengisi waktu yang tersedia. |
-
-## Struktur Repo
+## Isi
 
 ```
 lawofux/
-├── README.md
-└── laws/        # satu file per hukum (rencana)
+├── SKILL.md              # instruksi skill + alur kerja review
+└── references/
+    └── laws.md           # 30 hukum, slug, arti, cara pakai
 ```
 
-## Template Entri Hukum
+## Instalasi
 
-```md
-# Nama Hukum
+Via [skills.sh](https://www.skills.sh/) (setelah repo dipublikasikan di sana):
 
-**Definisi:** satu kalimat.
-
-**Penerapan:** contoh nyata di antarmuka.
-
-**Hindari:** kesalahan umum.
-
-**Sumber:** tautan atau referensi.
+```powershell
+npx skills add Demcruise/lawofux
 ```
 
-## Kontribusi
+Atau manual, clone ke folder skills Claude Code:
 
-1. Fork repo.
-2. Tambah file di `laws/` memakai template di atas.
-3. Buka pull request dengan deskripsi singkat.
+```powershell
+git clone https://github.com/Demcruise/lawofux.git "$HOME\.claude\skills\lawofux"
+```
 
-## Referensi
+Restart sesi Claude Code. Skill aktif otomatis saat kamu minta review desain, atau sebut "laws of UX".
 
-- [Laws of UX](https://lawsofux.com) oleh Jon Yablonski, koleksi hukum UX yang menginspirasi repo ini.
+## Contoh pemakaian
+
+- "Review halaman checkout ini pakai laws of UX."
+- "Menu navigasi ini terlalu panjang, hukum UX mana yang relevan?"
+- "Kenapa tombol ini sulit diklik di mobile?" (Fitts's Law)
+
+## Hukum yang dicakup
+
+Aesthetic-Usability Effect, Choice Overload, Chunking, Cognitive Bias, Cognitive Load, Doherty Threshold, Fitts's Law, Flow, Goal-Gradient Effect, Hick's Law, Jakob's Law, Law of Common Region, Law of Proximity, Law of Prägnanz, Law of Similarity, Law of Uniform Connectedness, Mental Model, Miller's Law, Occam's Razor, Paradox of the Active User, Pareto Principle, Parkinson's Law, Peak-End Rule, Postel's Law, Selective Attention, Serial Position Effect, Tesler's Law, Von Restorff Effect, Working Memory, Zeigarnik Effect.
+
+## Kredit
+
+Semua hukum dan nama berasal dari [lawsofux.com](https://lawsofux.com/) oleh Jon Yablonski. Repo ini bukan afiliasi resmi.
