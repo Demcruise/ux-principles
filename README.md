@@ -14,6 +14,14 @@ ux-principles/
 
 ## Instalasi
 
+Lewat [skills.sh](https://www.skills.sh/) (butuh Node.js 22.20+):
+
+```powershell
+npx skills add Demcruise/ux-principles
+```
+
+Atau manual:
+
 ```powershell
 git clone https://github.com/Demcruise/ux-principles.git "$HOME\.claude\skills\ux-principles"
 ```
