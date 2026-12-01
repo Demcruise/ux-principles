@@ -1,9 +1,8 @@
 ---
 name: choice-overload
 description: |
-  Applies Choice Overload (evidence grade B, contested) in UX review and design decisions.
-  Use when there are too many plans, products, or options, someone wants to cut options to raise conversion, or the jam study is cited. Gives what the evidence supports, what not to claim, and a testable check.
-  For a full multi-principle review, use `ux-principles`.
+  Applies Choice Overload to UX review and design decisions. Evidence grade: B, contested.
+  Use when there are too many plans, products, or options, someone wants to cut options to raise conversion, or the jam study is cited.
 ---
 
 # Choice Overload

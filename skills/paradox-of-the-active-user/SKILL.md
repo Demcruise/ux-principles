@@ -1,9 +1,8 @@
 ---
 name: paradox-of-the-active-user
 description: |
-  Applies Paradox of the Active User (evidence grade B/C) in UX review and design decisions.
-  Use when onboarding tours, tutorials, documentation nobody reads, or tooltips walkthroughs are designed or reviewed. Gives what the evidence supports, what not to claim, and a testable check.
-  For a full multi-principle review, use `ux-principles`.
+  Applies Paradox of the Active User to UX review and design decisions. Evidence grade: B/C.
+  Use when onboarding tours, tutorials, documentation nobody reads, or tooltips walkthroughs are designed or reviewed.
 ---
 
 # Paradox of the Active User

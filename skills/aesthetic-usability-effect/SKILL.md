@@ -1,9 +1,8 @@
 ---
 name: aesthetic-usability-effect
 description: |
-  Applies Aesthetic-Usability Effect (evidence grade B) in UX review and design decisions.
-  Use when a polished UI is rated easier to use, satisfaction scores rise after a visual redesign, or a team treats good-looking as usable. Gives what the evidence supports, what not to claim, and a testable check.
-  For a full multi-principle review, use `ux-principles`.
+  Applies Aesthetic-Usability Effect to UX review and design decisions. Evidence grade: B.
+  Use when a polished UI is rated easier to use, satisfaction scores rise after a visual redesign, or a team treats good-looking as usable.
 ---
 
 # Aesthetic-Usability Effect

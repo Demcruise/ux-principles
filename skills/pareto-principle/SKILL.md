@@ -1,9 +1,8 @@
 ---
 name: pareto-principle
 description: |
-  Applies Pareto Principle (80/20) (evidence grade B (statistics) / C (design rule)) in UX review and design decisions.
-  Use when someone cites 80/20 to prioritize features, bugs, or content. Gives what the evidence supports, what not to claim, and a testable check.
-  For a full multi-principle review, use `ux-principles`.
+  Applies Pareto Principle (80/20) to UX review and design decisions. Evidence grade: B (statistics) / C (design rule).
+  Use when someone cites 80/20 to prioritize features, bugs, or content.
 ---
 
 # Pareto Principle (80/20)

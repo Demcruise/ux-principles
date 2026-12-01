@@ -1,9 +1,8 @@
 ---
 name: law-of-pragnanz
 description: |
-  Applies Law of Prägnanz (evidence grade C) in UX review and design decisions.
-  Use when someone argues for 'simpler shapes', cleaner icons, or a simpler layout on perceptual grounds. Gives what the evidence supports, what not to claim, and a testable check.
-  For a full multi-principle review, use `ux-principles`.
+  Applies Law of Prägnanz to UX review and design decisions. Evidence grade: C.
+  Use when someone argues for 'simpler shapes', cleaner icons, or a simpler layout on perceptual grounds.
 ---
 
 # Law of Prägnanz

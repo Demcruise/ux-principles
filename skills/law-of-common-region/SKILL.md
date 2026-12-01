@@ -1,9 +1,8 @@
 ---
 name: law-of-common-region
 description: |
-  Applies Law of Common Region (evidence grade B) in UX review and design decisions.
-  Use when cards, borders, panels, background fills, or 'too many boxes' come up in a layout review. Gives what the evidence supports, what not to claim, and a testable check.
-  For a full multi-principle review, use `ux-principles`.
+  Applies Law of Common Region to UX review and design decisions. Evidence grade: B.
+  Use when cards, borders, panels, background fills, or 'too many boxes' come up in a layout review.
 ---
 
 # Law of Common Region

@@ -1,9 +1,8 @@
 ---
 name: selective-attention
 description: |
-  Applies Selective Attention (banner blindness) (evidence grade B) in UX review and design decisions.
-  Use when users miss a notice, a banner or promo area is ignored, or an important message goes unseen. Gives what the evidence supports, what not to claim, and a testable check.
-  For a full multi-principle review, use `ux-principles`.
+  Applies Selective Attention (banner blindness) to UX review and design decisions. Evidence grade: B.
+  Use when users miss a notice, a banner or promo area is ignored, or an important message goes unseen.
 ---
 
 # Selective Attention (banner blindness)

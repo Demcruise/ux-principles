@@ -1,9 +1,8 @@
 ---
 name: mental-model
 description: |
-  Applies Mental Model (evidence grade C (UI form)) in UX review and design decisions.
-  Use when users misunderstand how the product works (saving, syncing, permissions), or a team claims to match 'the user's mental model'. Gives what the evidence supports, what not to claim, and a testable check.
-  For a full multi-principle review, use `ux-principles`.
+  Applies Mental Model to UX review and design decisions. Evidence grade: C (UI form).
+  Use when users misunderstand how the product works (saving, syncing, permissions), or a team claims to match 'the user's mental model'.
 ---
 
 # Mental Model

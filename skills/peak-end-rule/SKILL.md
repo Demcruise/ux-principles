@@ -1,9 +1,8 @@
 ---
 name: peak-end-rule
 description: |
-  Applies Peak-End Rule (evidence grade B) in UX review and design decisions.
-  Use when the end of a flow (confirmation, receipt, offboarding), a painful step, or post-task satisfaction is reviewed. Gives what the evidence supports, what not to claim, and a testable check.
-  For a full multi-principle review, use `ux-principles`.
+  Applies Peak-End Rule to UX review and design decisions. Evidence grade: B.
+  Use when the end of a flow (confirmation, receipt, offboarding), a painful step, or post-task satisfaction is reviewed.
 ---
 
 # Peak-End Rule

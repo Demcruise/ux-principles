@@ -1,9 +1,8 @@
 ---
 name: fitts-law
 description: |
-  Applies Fitts's Law (evidence grade A) in UX review and design decisions.
-  Use when buttons or tap targets are small or hard to hit, controls sit far from where the pointer or thumb is, or target size and placement are debated. Gives what the evidence supports, what not to claim, and a testable check.
-  For a full multi-principle review, use `ux-principles`.
+  Applies Fitts's Law to UX review and design decisions. Evidence grade: A.
+  Use when buttons or tap targets are small or hard to hit, controls sit far from where the pointer or thumb is, or target size and placement are debated.
 ---
 
 # Fitts's Law

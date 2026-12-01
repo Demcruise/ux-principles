@@ -1,9 +1,8 @@
 ---
 name: law-of-similarity
 description: |
-  Applies Law of Similarity (evidence grade B) in UX review and design decisions.
-  Use when links look like plain text, buttons are styled inconsistently, or one color means different things. Gives what the evidence supports, what not to claim, and a testable check.
-  For a full multi-principle review, use `ux-principles`.
+  Applies Law of Similarity to UX review and design decisions. Evidence grade: B.
+  Use when links look like plain text, buttons are styled inconsistently, or one color means different things.
 ---
 
 # Law of Similarity

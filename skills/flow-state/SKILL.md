@@ -1,9 +1,8 @@
 ---
 name: flow-state
 description: |
-  Applies Flow (evidence grade B) in UX review and design decisions.
-  Use when engagement, immersion, focus modes, interruptions in a core task, or difficulty balance comes up. Gives what the evidence supports, what not to claim, and a testable check.
-  For a full multi-principle review, use `ux-principles`.
+  Applies Flow to UX review and design decisions. Evidence grade: B.
+  Use when engagement, immersion, focus modes, interruptions in a core task, or difficulty balance comes up.
 ---
 
 # Flow

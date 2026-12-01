@@ -1,9 +1,8 @@
 ---
 name: postels-law
 description: |
-  Applies Postel's Law (Robustness Principle) (evidence grade B (engineering maxim)) in UX review and design decisions.
-  Use when form input formats (phone, date, card, postcode), validation rules, or format error messages are designed or reviewed. Gives what the evidence supports, what not to claim, and a testable check.
-  For a full multi-principle review, use `ux-principles`.
+  Applies Postel's Law (Robustness Principle) to UX review and design decisions. Evidence grade: B (engineering maxim).
+  Use when form input formats (phone, date, card, postcode), validation rules, or format error messages are designed or reviewed.
 ---
 
 # Postel's Law (Robustness Principle)

@@ -1,9 +1,8 @@
 ---
 name: cognitive-load
 description: |
-  Applies Cognitive Load (evidence grade B (learning) / C (UI)) in UX review and design decisions.
-  Use when a screen feels overwhelming, a form or dashboard is dense, or someone asks to 'reduce cognitive load'. Gives what the evidence supports, what not to claim, and a testable check.
-  For a full multi-principle review, use `ux-principles`.
+  Applies Cognitive Load to UX review and design decisions. Evidence grade: B (learning) / C (UI).
+  Use when a screen feels overwhelming, a form or dashboard is dense, or someone asks to 'reduce cognitive load'.
 ---
 
 # Cognitive Load

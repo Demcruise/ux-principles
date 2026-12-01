@@ -1,9 +1,8 @@
 ---
 name: hicks-law
 description: |
-  Applies Hick's Law (Hick-Hyman) (evidence grade B) in UX review and design decisions.
-  Use when menu or navigation length, number of options, or decision time is discussed. Gives what the evidence supports, what not to claim, and a testable check.
-  For a full multi-principle review, use `ux-principles`.
+  Applies Hick's Law (Hick-Hyman) to UX review and design decisions. Evidence grade: B.
+  Use when menu or navigation length, number of options, or decision time is discussed.
 ---
 
 # Hick's Law (Hick-Hyman)

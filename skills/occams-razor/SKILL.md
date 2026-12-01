@@ -1,9 +1,8 @@
 ---
 name: occams-razor
 description: |
-  Applies Occam's Razor (evidence grade C) in UX review and design decisions.
-  Use when someone argues for minimalism, removing features, or 'the simplest design'. Gives what the evidence supports, what not to claim, and a testable check.
-  For a full multi-principle review, use `ux-principles`.
+  Applies Occam's Razor to UX review and design decisions. Evidence grade: C.
+  Use when someone argues for minimalism, removing features, or 'the simplest design'.
 ---
 
 # Occam's Razor

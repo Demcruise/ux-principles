@@ -1,9 +1,8 @@
 ---
 name: jakobs-law
 description: |
-  Applies Jakob's Law (evidence grade C) in UX review and design decisions.
-  Use when a custom pattern competes with a platform convention, or someone says 'users expect the standard way'. Gives what the evidence supports, what not to claim, and a testable check.
-  For a full multi-principle review, use `ux-principles`.
+  Applies Jakob's Law to UX review and design decisions. Evidence grade: C.
+  Use when a custom pattern competes with a platform convention, or someone says 'users expect the standard way'.
 ---
 
 # Jakob's Law

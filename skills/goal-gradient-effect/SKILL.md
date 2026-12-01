@@ -1,9 +1,8 @@
 ---
 name: goal-gradient-effect
 description: |
-  Applies Goal-Gradient Effect (evidence grade B) in UX review and design decisions.
-  Use when progress bars, step indicators, onboarding checklists, loyalty cards, or multi-step forms are designed or reviewed. Gives what the evidence supports, what not to claim, and a testable check.
-  For a full multi-principle review, use `ux-principles`.
+  Applies Goal-Gradient Effect to UX review and design decisions. Evidence grade: B.
+  Use when progress bars, step indicators, onboarding checklists, loyalty cards, or multi-step forms are designed or reviewed.
 ---
 
 # Goal-Gradient Effect

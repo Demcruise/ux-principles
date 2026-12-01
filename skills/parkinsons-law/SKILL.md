@@ -1,9 +1,8 @@
 ---
 name: parkinsons-law
 description: |
-  Applies Parkinson's Law (evidence grade C) in UX review and design decisions.
-  Use when someone proposes timers, deadlines, or shorter time limits so users finish faster. Gives what the evidence supports, what not to claim, and a testable check.
-  For a full multi-principle review, use `ux-principles`.
+  Applies Parkinson's Law to UX review and design decisions. Evidence grade: C.
+  Use when someone proposes timers, deadlines, or shorter time limits so users finish faster.
 ---
 
 # Parkinson's Law

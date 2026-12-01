@@ -1,9 +1,8 @@
 ---
 name: von-restorff-effect
 description: |
-  Applies Von Restorff Effect (Isolation Effect) (evidence grade B (memory) / C (UI)) in UX review and design decisions.
-  Use when someone wants to make an element 'stand out', a primary CTA is emphasized, or several items are highlighted at once. Gives what the evidence supports, what not to claim, and a testable check.
-  For a full multi-principle review, use `ux-principles`.
+  Applies Von Restorff Effect (Isolation Effect) to UX review and design decisions. Evidence grade: B (memory) / C (UI).
+  Use when someone wants to make an element 'stand out', a primary CTA is emphasized, or several items are highlighted at once.
 ---
 
 # Von Restorff Effect (Isolation Effect)

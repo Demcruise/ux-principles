@@ -1,9 +1,8 @@
 ---
 name: serial-position-effect
 description: |
-  Applies Serial Position Effect (evidence grade A (lab) / C (UI)) in UX review and design decisions.
-  Use when item order in a list, menu, or onboarding sequence is debated, or someone says 'put important items first and last'. Gives what the evidence supports, what not to claim, and a testable check.
-  For a full multi-principle review, use `ux-principles`.
+  Applies Serial Position Effect to UX review and design decisions. Evidence grade: A (lab) / C (UI).
+  Use when item order in a list, menu, or onboarding sequence is debated, or someone says 'put important items first and last'.
 ---
 
 # Serial Position Effect

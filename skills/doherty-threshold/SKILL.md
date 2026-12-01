@@ -1,9 +1,8 @@
 ---
 name: doherty-threshold
 description: |
-  Applies Doherty Threshold (evidence grade C for the '400 ms' figure) in UX review and design decisions.
-  Use when an interface feels slow, loading states or spinners are discussed, or someone cites '400 ms'. Gives what the evidence supports, what not to claim, and a testable check.
-  For a full multi-principle review, use `ux-principles`.
+  Applies Doherty Threshold to UX review and design decisions. Evidence grade: C for the '400 ms' figure.
+  Use when an interface feels slow, loading states or spinners are discussed, or someone cites '400 ms'.
 ---
 
 # Doherty Threshold

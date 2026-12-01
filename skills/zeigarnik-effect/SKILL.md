@@ -1,9 +1,8 @@
 ---
 name: zeigarnik-effect
 description: |
-  Applies Zeigarnik Effect (evidence grade C (memory) / B (resumption)) in UX review and design decisions.
-  Use when drafts, unfinished tasks, 'resume where you left off', or incomplete-profile nudges are designed or reviewed. Gives what the evidence supports, what not to claim, and a testable check.
-  For a full multi-principle review, use `ux-principles`.
+  Applies Zeigarnik Effect to UX review and design decisions. Evidence grade: C (memory) / B (resumption).
+  Use when drafts, unfinished tasks, 'resume where you left off', or incomplete-profile nudges are designed or reviewed.
 ---
 
 # Zeigarnik Effect

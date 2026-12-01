@@ -1,9 +1,8 @@
 ---
 name: teslers-law
 description: |
-  Applies Tesler's Law (Conservation of Complexity) (evidence grade C) in UX review and design decisions.
-  Use when a team debates who should handle complexity (user vs system), smart defaults, or how many settings to expose. Gives what the evidence supports, what not to claim, and a testable check.
-  For a full multi-principle review, use `ux-principles`.
+  Applies Tesler's Law (Conservation of Complexity) to UX review and design decisions. Evidence grade: C.
+  Use when a team debates who should handle complexity (user vs system), smart defaults, or how many settings to expose.
 ---
 
 # Tesler's Law (Conservation of Complexity)

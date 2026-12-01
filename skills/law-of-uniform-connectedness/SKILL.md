@@ -1,9 +1,8 @@
 ---
 name: law-of-uniform-connectedness
 description: |
-  Applies Law of Uniform Connectedness (evidence grade B (weak form) / C (strong 'first' claim)) in UX review and design decisions.
-  Use when lines, connectors, steppers, timelines, or tree diagrams link elements in a layout. Gives what the evidence supports, what not to claim, and a testable check.
-  For a full multi-principle review, use `ux-principles`.
+  Applies Law of Uniform Connectedness to UX review and design decisions. Evidence grade: B (weak form) / C (strong 'first' claim).
+  Use when lines, connectors, steppers, timelines, or tree diagrams link elements in a layout.
 ---
 
 # Law of Uniform Connectedness

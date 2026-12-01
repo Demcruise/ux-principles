@@ -1,9 +1,8 @@
 ---
 name: law-of-proximity
 description: |
-  Applies Law of Proximity (evidence grade B) in UX review and design decisions.
-  Use when spacing, whitespace, labels that sit far from their fields, or unclear grouping in a layout or form. Gives what the evidence supports, what not to claim, and a testable check.
-  For a full multi-principle review, use `ux-principles`.
+  Applies Law of Proximity to UX review and design decisions. Evidence grade: B.
+  Use when spacing, whitespace, labels that sit far from their fields, or unclear grouping in a layout or form.
 ---
 
 # Law of Proximity

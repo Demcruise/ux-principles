@@ -1,9 +1,8 @@
 ---
 name: working-memory
 description: |
-  Applies Working Memory (evidence grade A (dual-task effects) / B, contested (capacity ~4)) in UX review and design decisions.
-  Use when users must remember codes, prices, or choices between screens, compare across pages, or do two things at once. Gives what the evidence supports, what not to claim, and a testable check.
-  For a full multi-principle review, use `ux-principles`.
+  Applies Working Memory to UX review and design decisions. Evidence grade: A (dual-task effects) / B, contested (capacity ~4).
+  Use when users must remember codes, prices, or choices between screens, compare across pages, or do two things at once.
 ---
 
 # Working Memory

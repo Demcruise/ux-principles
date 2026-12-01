@@ -1,9 +1,8 @@
 ---
 name: cognitive-bias
 description: |
-  Applies Cognitive Bias (evidence grade A (core effects) / C (UX bias lists)) in UX review and design decisions.
-  Use when anchoring, loss aversion, defaults, price framing, or a 'list of cognitive biases for designers' comes up. Gives what the evidence supports, what not to claim, and a testable check.
-  For a full multi-principle review, use `ux-principles`.
+  Applies Cognitive Bias to UX review and design decisions. Evidence grade: A (core effects) / C (UX bias lists).
+  Use when anchoring, loss aversion, defaults, price framing, or a 'list of cognitive biases for designers' comes up.
 ---
 
 # Cognitive Bias

@@ -1,9 +1,8 @@
 ---
 name: millers-law
 description: |
-  Applies Miller's Law (7±2) (evidence grade C as a UI rule) in UX review and design decisions.
-  Use when someone cites '7±2' or 'no more than 7 items' for menus, tabs, or lists. Gives what the evidence supports, what not to claim, and a testable check.
-  For a full multi-principle review, use `ux-principles`.
+  Applies Miller's Law (7±2) to UX review and design decisions. Evidence grade: C as a UI rule.
+  Use when someone cites '7±2' or 'no more than 7 items' for menus, tabs, or lists.
 ---
 
 # Miller's Law (7±2)

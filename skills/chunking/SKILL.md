@@ -1,9 +1,8 @@
 ---
 name: chunking
 description: |
-  Applies Chunking (evidence grade B) in UX review and design decisions.
-  Use when users read, copy, or type long codes, card numbers, phone numbers, or IBANs, or content is split into groups to help recall. Gives what the evidence supports, what not to claim, and a testable check.
-  For a full multi-principle review, use `ux-principles`.
+  Applies Chunking to UX review and design decisions. Evidence grade: B.
+  Use when users read, copy, or type long codes, card numbers, phone numbers, or IBANs, or content is split into groups to help recall.
 ---
 
 # Chunking
