@@ -28,7 +28,7 @@ If the user or task is missing, state your assumption in one line and continue.
 ## Process
 
 1. Frame the problem in one line: user, task, friction.
-2. Map the symptom to a section in `references/principles.md`.
+2. Map the symptom to a section in `skills/ux-principles/references/principles.md`.
 3. Select 3-5 principles that clearly apply.
 4. Evaluate each: status (meets / at risk / breaks), why, fix, check.
 5. Rank fixes by impact and effort; lead with the single best change.
@@ -49,7 +49,7 @@ Needs user testing: <list or "none">
 ## Rules
 
 - Cite a principle only when it explains the evidence. No principle-dropping.
-- Show each principle's evidence grade (A/B/C) from `references/principles.md`. A grade-C principle can raise a question but never justify a verdict.
+- Show each principle's evidence grade (A/B/C) from `skills/ux-principles/references/principles.md`. A grade-C principle can raise a question but never justify a verdict.
 - Never present 7±2, 400 ms, or 80/20 as a UI threshold; use the reference "Check" column.
 - One concrete fix per finding; no vague advice like "improve hierarchy".
 - Note deliberate tradeoffs instead of calling them errors.
