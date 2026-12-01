@@ -6,7 +6,8 @@ Claude skill untuk mendesain dan me-review antarmuka memakai prinsip UX dan pers
 
 ```
 ux-principles/
-├── SKILL.md                 # alur kerja, peta masalah, format output
+├── SKILL.md                 # skill: workflow, peta gejala, evaluasi
+├── AGENT.md                 # definisi agent reviewer
 └── references/
     └── principles.md        # prinsip per masalah + pertanyaan cek
 ```

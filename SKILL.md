@@ -1,38 +1,96 @@
 ---
 name: ux-principles
-description: Review or design interfaces using proven UX and perception principles, organized by the design problem at hand. Use for UI/UX critique, usability review, layout and grouping, navigation and menus, forms, onboarding, loading and feedback, progress and engagement, and when the user mentions Fitts, Hick, Jakob, Miller, Gestalt, cognitive load, or asks "why is this hard to use".
+description: |
+  Guides principle-based UX review and design decisions for digital products (web and mobile)—
+  diagnosing layout and grouping, choice and decision friction, memory and attention load,
+  interaction speed and target sizing, expectations and onboarding, motivation and progress,
+  and feature prioritization.
+  Use when critiquing a screen or flow, explaining why an interface feels hard to use, choosing
+  between design options, or backing a design decision with established perception and
+  cognition principles—not for end-to-end product design process (product-designer),
+  requirements documents (business-analyst), or front-end implementation
+  (senior-frontend-software-engineer, ui-software-engineer).
 ---
 
 # UX Principles
 
-Diagnose an interface by problem type, then apply the matching principles from [references/principles.md](references/principles.md).
+## When to Use
 
-## Workflow
+- Review a screen or flow and explain *why* it feels cluttered, slow, or confusing
+- Choose between two design options using perception and cognition principles
+- Justify a design decision to stakeholders with a named principle and a testable check
+- Find the highest-impact fix in an existing interface
 
-1. Name the problem in one line (e.g. "users miss the main button", "checkout feels long").
-2. Open the matching section in the reference file. Take at most 3-5 principles.
-3. For each: say whether the design meets, risks, or breaks it, why, and one concrete fix.
-4. Skip principles that do not clearly apply. They are heuristics, not rules; note deliberate tradeoffs.
-5. If you can, back the fix with a check the user can run (5-second test, click-target measurement, response timing).
+## When NOT to Use
 
-## Problem map
+- Problem framing, journeys, wireframes, handoff → `product-designer`
+- Requirements and user stories → `business-analyst`
+- Component code, tokens, Storybook → `ui-software-engineer`
+- Prototypes and in-product UX fixes → `ux-software-engineer`
+- Copy and long-form docs → `tech-writer-researcher`
 
-| Symptom | Section in reference |
-|---------|----------------------|
+## Related skills
+
+| Need | Skill |
+|---|---|
+| Full design process, flows, specs, handoff | `product-designer` |
+| Build UI from specs | `ui-software-engineer` |
+| Prototypes, in-product UX audits | `ux-software-engineer` |
+| Requirements | `business-analyst` |
+
+## Core Workflows
+
+### 1. Frame the problem
+
+1. State the user, the task, and the observed friction in one line
+2. Name the evidence: usability test, analytics, support tickets, or your own read
+3. Map the symptom to a section using the table below
+
+| Symptom | Section |
+|---|---|
 | Cluttered, hard to scan, unclear grouping | Grouping and hierarchy |
-| Users overwhelmed, slow to decide | Choices and decisions |
-| Users forget, get lost, drop off mid-task | Memory and attention |
+| Overwhelmed, slow to decide | Choices and decisions |
+| Forgets, gets lost, drops off mid-task | Memory and attention |
 | Missed or hard-to-hit controls, slow feel | Interaction and speed |
-| Product feels unfamiliar or confusing | Expectations and learning |
+| Unfamiliar or confusing product | Expectations and learning |
 | Low completion, weak motivation | Motivation and progress |
 | Too many features, unclear priorities | Simplicity and priorities |
 
-## Output format
+**See `references/principles.md` for principles and check questions per section.**
 
-```
-**<Principle>**: <meets / at risk / breaks>
-Why: <one line tied to this design>
-Fix: <one concrete change>
-```
+### 2. Select principles
 
-Order by impact. End with the single change that helps most.
+- Pick 3-5 principles that clearly apply; skip the rest
+- Treat principles as heuristics, not rules; record deliberate tradeoffs
+- Prefer principles that explain the observed evidence over generic ones
+
+### 3. Evaluate the design
+
+For each selected principle, record:
+
+| Field | Content |
+|---|---|
+| Principle | Name |
+| Status | Meets / at risk / breaks |
+| Why | One line tied to this design |
+| Fix | One concrete change |
+| Check | A test the team can run |
+
+Checks: five-second test, target-size measurement, response timing, task completion count.
+
+### 4. Prioritize fixes
+
+1. Rank by user impact and effort
+2. Lead with the single change that helps most
+3. Park low-impact items as design debt
+
+### 5. Hand back
+
+- Deliver the table from step 3 plus the ranked list
+- Flag open questions and what needs real user testing
+- Route spec, build, or copy work to the related skills above
+
+## When to load references
+
+- **Any review** → `references/principles.md`
+- **Agent setup** → `AGENT.md`
